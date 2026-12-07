@@ -8,7 +8,7 @@
 - 💼 Data Science Intern @ Tech Solutions (Jun–Jul 2024)
 - 📫 Reach me: mzainsaddiqui272@gmail.com
 - 🔗 LinkedIn: https://www.linkedin.com/in/muhammad-zain-saddiqui-03ba03364
-- 🌐 Portfolio: https://muse.ai/s/muhammad-zain-siddiqui-portfolio-pxy6xepxtxy1xoll/xlcwB-FEkx8PsLQ1HOaOYEYGUEtBFDixuVo-7d7Y8cM
+- 🌐 Portfolio: https://mzainsaddiqui.github.io/Portfolio/
 
 ## 🛠️ Skills
 
